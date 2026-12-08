@@ -2,6 +2,8 @@
   // Static site served by Cloudflare Workers. No build step, no Worker code.
   "name": "matthewdance-ca",
   "compatibility_date": "2026-12-01",
+  // Keep the temporary *.workers.dev address on until the real domain is attached.
+  "workers_dev": true,
   "assets": {
     "directory": "./public"
   }
