@@ -1,3 +1,10 @@
-/blog       /#writing   301
-/blog/*     /#writing   301
+/blog       /writing/   301
+/blog/       /writing/   301
+/blog/getting-people-off-their-chairs-lessons-from-the-ecological-corridors-amp-crossings-forum   /writing/getting-people-off-their-chairs/   301
+/blog/from-sakaw-to-ceremony-how-edmonton-is-learning-to-receive-a-name   /writing/from-sakaw-to-ceremony/   301
+/blog/generous-authority-stepping-into-yourself-to-hold-the-room   /writing/generous-authority/   301
+/blog/mapping-and-facilitation   /writing/collaborative-mapping/   301
+/blog/how-i-work-a-first-attempt-at-a-process-map   /writing/how-i-work/   301
+/blog/six-weeks-five-days-one-standard-what-the-coal-to-gas-process-taught-me-about-working-fast   /writing/six-weeks-five-days-one-standard/   301
+/blog/*     /writing/   301
 /cart       /           301

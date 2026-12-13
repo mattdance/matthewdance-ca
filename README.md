@@ -14,12 +14,13 @@ The site files live in `public/`.
 | `public/img/contours-cavell.svg` | Hero contour lines, Mount Edith Cavell, Jasper (3,363 m) |
 | `public/img/matt-dance.jpg` | About portrait, cropped 4:5 from the May 2026 headshots (DanceHeadshot-15) |
 | `public/favicon.svg` | Browser tab icon, the orange summit triangle |
-| `public/_redirects` | Cloudflare redirects. Old Squarespace `/blog` and `/cart` addresses point back to the home page |
+| `public/writing/` | The Writing list page and one folder per post (`/writing/<slug>/index.html`), built from the Squarespace export |
+| `public/img/writing/` | Images used in the posts |
+| `public/_redirects` | Cloudflare redirects. Each old Squarespace `/blog/...` post address points to its new `/writing/...` page; `/cart` points home |
 | `public/robots.txt`, `public/sitemap.xml` | For search engines |
 
 ## Still to fill in
 
-- **Writing.** The six post titles and the "All writing" button link to nothing yet. They wait on the Substack decision.
 
 ## Hosting on Cloudflare
 
@@ -40,4 +41,8 @@ Do these in order. The email steps matter most, because matt@matthewdance.ca run
 5. Once Cloudflare says the site is active, attach `matthewdance.ca` and `www.matthewdance.ca` as custom domains on the Worker (Settings, Domains & Routes).
 6. Send a test email to matt@matthewdance.ca from another account and reply to it. Check the site loads on both addresses.
 7. Add the site to Google Search Console and submit `https://matthewdance.ca/sitemap.xml`.
-8. Only then cancel Squarespace. Export the blog posts first.
+8. Only then cancel Squarespace. (The blog posts are already moved into `public/writing/`.)
+
+## Adding a new post
+
+Make a folder `public/writing/<short-slug>/` with an `index.html` copied from an existing post, swap in the title, date and text, add it to the top of `public/writing/index.html`, the Writing list on the home page, and `public/sitemap.xml`.
