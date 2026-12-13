@@ -11,8 +11,10 @@ The site files live in `public/`.
 | File | What it is |
 |---|---|
 | `public/index.html` | The whole site |
+| `public/what-i-do/index.html` | The What I do page, linked from the Approach section |
 | `public/img/contours-cavell.svg` | Hero contour lines, Mount Edith Cavell, Jasper (3,363 m) |
 | `public/img/matt-dance.jpg` | About portrait, cropped 4:5 from the May 2026 headshots (DanceHeadshot-15) |
+| `public/img/matthewdance-wordmark.svg` | Header logo, the Matthew Dance Facilitation wordmark |
 | `public/favicon.svg` | Browser tab icon, the orange summit triangle |
 | `public/writing/` | The Writing list page and one folder per post (`/writing/<slug>/index.html`), built from the Squarespace export |
 | `public/img/writing/` | Images used in the posts |
