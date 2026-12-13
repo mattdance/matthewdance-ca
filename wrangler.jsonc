@@ -4,6 +4,11 @@
   "compatibility_date": "2026-12-01",
   // Keep the temporary *.workers.dev address on until the real domain is attached.
   "workers_dev": true,
+  // The live addresses. Cloudflare creates the DNS records for these itself.
+  "routes": [
+    { "pattern": "matthewdance.ca", "custom_domain": true },
+    { "pattern": "www.matthewdance.ca", "custom_domain": true }
+  ],
   "assets": {
     "directory": "./public"
   }
