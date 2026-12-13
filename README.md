@@ -15,7 +15,8 @@ The site files live in `public/`.
 | `public/img/contours-cavell.svg` | Hero contour lines, Mount Edith Cavell, Jasper (3,363 m) |
 | `public/img/matt-dance.jpg` | About portrait, cropped 4:5 from the May 2026 headshots (DanceHeadshot-15) |
 | `public/img/matthewdance-wordmark.svg` | Header logo, the Matthew Dance Facilitation wordmark |
-| `public/favicon.svg` | Browser tab icon, the orange summit triangle |
+| `public/favicon.svg` | Browser tab icon, the teal badge with the rust summit triangle |
+| `public/favicon-32.png`, `public/apple-touch-icon.png` | PNG versions for older browsers and phone home screens |
 | `public/writing/` | The Writing list page and one folder per post (`/writing/<slug>/index.html`), built from the Squarespace export |
 | `public/img/writing/` | Images used in the posts |
 | `public/_redirects` | Cloudflare redirects. Each old Squarespace `/blog/...` post address points to its new `/writing/...` page; `/cart` points home |
