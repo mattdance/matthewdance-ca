@@ -12,13 +12,13 @@ The site files live in `public/`.
 |---|---|
 | `public/index.html` | The whole site |
 | `public/img/contours-cavell.svg` | Hero contour lines, Mount Edith Cavell, Jasper (3,363 m) |
+| `public/img/matt-dance.jpg` | About portrait, cropped 4:5 from the May 2026 headshots (DanceHeadshot-15) |
 | `public/favicon.svg` | Browser tab icon, the orange summit triangle |
 | `public/_redirects` | Cloudflare redirects. Old Squarespace `/blog` and `/cart` addresses point back to the home page |
 | `public/robots.txt`, `public/sitemap.xml` | For search engines |
 
 ## Still to fill in
 
-- **Portrait.** The About section has a dashed placeholder. Drop a photo in `public/img/` and swap the placeholder for an `<img>`.
 - **Writing.** The six post titles and the "All writing" button link to nothing yet. They wait on the Substack decision.
 
 ## Hosting on Cloudflare
